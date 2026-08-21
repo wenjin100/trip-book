@@ -1,0 +1,24 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the IDE and in the
+# `flutter analyze` command.
+
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  # The lint rules applied to this project can be customized in the
+  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
+  # included above as well as other existing packages.
+  #
+  # For more information about the available lint rules and how to
+  # customize them, see https://dart.dev/lints
+  #
+  # NOTE: If the analyzer finds no lints configured, it will default to
+  # `package:lints/recommended.yaml`.
+  rules:
+    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
+    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
+
+# Additional information about this file can be found at
+# https://dart.dev/tools/analyzer/options
