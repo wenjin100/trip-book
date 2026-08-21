@@ -1,0 +1,6 @@
+{
+  "dart.flutterRunLogFile": "",
+  "flutter.hotReloadOnSave": true,
+  "flutter.hotReloadOnSavePolicy": "allEditableFiles",
+  "dart.previewHotReloadOnSave": true
+}
